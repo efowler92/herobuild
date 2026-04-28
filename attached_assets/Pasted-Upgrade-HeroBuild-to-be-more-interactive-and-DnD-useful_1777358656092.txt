@@ -1,0 +1,104 @@
+Upgrade HeroBuild to be more interactive and DnD-useful.
+
+Do not rebuild from scratch. Add interactive tabletop features.
+
+1. Add Dice Roller Panel
+
+Create a fantasy-styled dice roller with buttons for:
+- d4
+- d6
+- d8
+- d10
+- d12
+- d20
+- d100
+
+Features:
+- click a die to roll it
+- show result prominently
+- add quick modifier input, such as +2 or -1
+- show final total
+- keep a roll history list
+
+Example:
+Rolled d20: 14
+Modifier: +3
+Total: 17
+
+2. Add “Roll for Stats” Feature
+
+Add a button:
+“Roll Ability Scores”
+
+Use classic 4d6 drop lowest logic:
+- roll 4 six-sided dice
+- drop the lowest
+- total the remaining 3
+- generate six scores
+
+Display:
+- Strength
+- Dexterity
+- Constitution
+- Intelligence
+- Wisdom
+- Charisma
+
+Let the user either:
+- assign scores manually
+- or auto-fill them into the character based on class
+
+Example:
+Wizard prioritizes Intelligence
+Rogue prioritizes Dexterity
+Fighter prioritizes Strength/Constitution
+Cleric prioritizes Wisdom
+
+3. Add Character Sheet Preview
+
+Add a simple character sheet section showing:
+- race
+- class
+- background
+- ability scores
+- traits
+- backstory
+- signature ability
+- flaw
+
+4. Add Interactive Forge Flow
+
+When “Forge Character” is clicked:
+- roll or assign stats
+- generate backstory
+- generate signature ability
+- generate flaw
+- update the final character sheet
+- show a short magical forge animation
+
+5. Add Roll History
+
+Roll history should track:
+- die rolled
+- modifier
+- result
+- timestamp
+
+Add “Clear History” button.
+
+6. UI Style
+
+Keep the dark fantasy style.
+Dice buttons should feel like carved runes or magical stones.
+Roll results should animate briefly when they appear.
+Use glow effects, sparks, or pulse effects subtly.
+
+7. Keep It Beginner-Friendly
+
+Add small helper text:
+- “d20 is commonly used for checks and attacks”
+- “4d6 drop lowest is a common way to create ability scores”
+- “Modifiers are bonuses or penalties added to rolls”
+
+Goal:
+HeroBuild should feel more like an interactive tabletop character creation companion, not just a static form.

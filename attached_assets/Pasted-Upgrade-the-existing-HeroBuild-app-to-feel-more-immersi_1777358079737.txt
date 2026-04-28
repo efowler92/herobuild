@@ -1,0 +1,112 @@
+Upgrade the existing HeroBuild app to feel more immersive, dynamic, and game-like.
+
+Focus on TWO major areas:
+1. Character Preview System (highest priority)
+2. UI Depth, Animation, and Interaction polish
+
+Do not rebuild from scratch. Improve the current structure.
+
+---
+
+PART 1: Character Preview System (CORE FEATURE)
+
+The character preview must feel alive and respond to user selections.
+
+Enhance the preview area:
+
+1. Dynamic Visual Changes
+- Race affects appearance:
+  - Elf → sharper ears, subtle blue/purple glow
+  - Tiefling → horns, red/purple glow
+  - Human → neutral tones
+  - Dwarf → thicker silhouette
+
+- Class affects visual elements:
+  - Cleric → glowing staff or aura (gold/white)
+  - Rogue → darker tones, reduced glow
+  - Wizard → arcane glow (blue/purple)
+  - Fighter → stronger silhouette
+
+2. Visual Layers
+Structure preview with layers:
+- Base silhouette
+- Feature overlays (ears, horns, etc.)
+- Equipment/props (staff, weapon)
+- Glow/aura effects
+
+3. Animation
+Add subtle animations:
+- slow glow pulse for magical classes
+- soft breathing/pulse effect
+- hover animation when interacting
+
+Do NOT overdo it. Keep it smooth and clean.
+
+---
+
+PART 2: UI DEPTH AND VISUAL POLISH
+
+Make the UI feel premium and immersive.
+
+1. Add Depth
+- soft gradients behind panels
+- subtle shadows
+- glowing borders (gold/purple accents)
+- layered card appearance
+
+2. Background Enhancement
+- faint texture or magical pattern
+- very subtle animated gradient or vignette
+
+3. Selection Feedback
+Improve interaction feedback:
+- selected buttons scale slightly
+- glow animation on selection
+- smooth transitions between states
+
+4. Dropdown Upgrade
+- style the background dropdown to match the theme
+- custom scroll styling
+- hover highlights
+- no default browser appearance
+
+---
+
+PART 3: CHARACTER CARD IMPROVEMENT
+
+Enhance the final character display:
+
+- stronger typography hierarchy
+- larger presence
+- gradient or framed card style
+- subtle glow edges
+- improve spacing and readability
+
+Make it feel like a finished “hero card,” not just output text.
+
+---
+
+PART 4: MICROINTERACTIONS
+
+Add small details that make it feel alive:
+- fade/slide transitions between selections
+- slight glow when hovering buttons
+- smooth updates to preview when changing race/class
+- optional typewriter effect for description text
+
+---
+
+CONSTRAINTS:
+
+- Do not simplify the UI
+- Do not remove existing features
+- Keep performance reasonable
+- Keep code modular and readable
+
+---
+
+GOAL:
+
+Transform HeroBuild from a clean UI into a visually rich, interactive fantasy character creator that feels like a real game interface.
+
+When someone sees it, it should feel polished, responsive, and immersive.

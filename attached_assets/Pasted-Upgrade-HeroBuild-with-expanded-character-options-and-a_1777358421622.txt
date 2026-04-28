@@ -1,0 +1,105 @@
+Upgrade HeroBuild with expanded character options and a working “Forge Character” flow.
+
+Do not rebuild from scratch. Improve the existing app.
+
+1. Add more races
+
+Expand race options to include:
+- Human
+- Elf
+- Dwarf
+- Tiefling
+- Half-Elf
+- Halfling
+- Dragonborn
+- Gnome
+- Half-Orc
+- Aasimar
+- Genasi
+- Tabaxi
+- Firbolg
+- Goblin
+- Orc
+
+Each race should affect:
+- preview silhouette/features
+- accent colors
+- short lore-style description
+- available visual traits when possible
+
+Examples:
+- Dragonborn → scales, horns, stronger silhouette, elemental accent
+- Tabaxi → catlike ears/tail, agile silhouette
+- Aasimar → gold/white glow, celestial aura
+- Genasi → elemental effects
+- Half-Orc/Orc → stronger build, tusks
+- Goblin/Gnome/Halfling → smaller silhouette
+- Firbolg → taller nature-themed look
+
+2. Make “Forge Character” actually do something
+
+When clicked:
+- trigger a short forge/ritual animation
+- generate a completed character profile
+- update the final character card
+- show a “Forged Hero” result panel or modal
+
+The forged result should include:
+- character name
+- race
+- class
+- background
+- selected traits
+- appearance summary
+- short backstory
+- starting personality
+- one signature ability or “heroic feature”
+- one flaw or complication
+- suggested role in a party
+
+3. Add forge animation
+
+Make it feel magical/game-like:
+- button glows
+- card pulses
+- sparks/embers/magic particles if possible
+- loading text such as:
+  “Gathering essence…”
+  “Shaping lineage…”
+  “Binding class path…”
+  “Forging hero…”
+
+Keep it quick, around 2 seconds.
+
+4. Improve generated text
+
+Generated text should feel fantasy-themed but readable.
+It should change based on race, class, background, and traits.
+Avoid generic repeated text.
+
+5. Add save/share actions
+
+After forging, add buttons:
+- Save Hero
+- Copy Summary
+- Reset
+- Forge Again
+
+Save Hero can store the forged character in localStorage.
+
+6. Add saved heroes panel
+
+Show a small saved heroes section with:
+- hero name
+- race/class
+- date created
+- click to reload hero
+- delete option
+
+7. Keep UI polished
+
+Maintain the dark fantasy game-style UI.
+Make the forge result feel like a reward moment.
+
+Goal:
+HeroBuild should feel less like a form and more like a fantasy character creation experience where clicking “Forge Character” creates a finished, shareable hero.

@@ -1,0 +1,160 @@
+Build a high-quality React web app called ArcaneForge, a DnD-style character creator with a strong focus on visual design, atmosphere, and immersive UI.
+
+This app should feel like a premium fantasy game interface, not a basic form.
+
+---
+
+CORE GOAL:
+Make the UI visually striking, polished, and immersive. Prioritize design, layout, and aesthetic quality as much as functionality.
+
+---
+
+TECH:
+- React + Vite
+- Tailwind CSS
+- Component-based architecture
+
+---
+
+DESIGN REQUIREMENTS (VERY IMPORTANT):
+
+- Dark fantasy theme
+- Deep blacks, purples, blues, gold accents
+- Soft glowing elements (subtle neon or magical glow effects)
+- Smooth transitions and hover effects
+- Layered UI (cards, panels, depth, shadows)
+- Rounded corners with soft gradients
+- Use glassmorphism or frosted panel effects where appropriate
+
+Typography:
+- Elegant, fantasy-style headings
+- Clean readable body text
+- Strong hierarchy between titles, sections, and inputs
+
+Layout:
+- Split screen:
+  LEFT → Character controls (form + selectors)
+  RIGHT → Live character preview card
+
+---
+
+CORE FEATURES:
+
+1. Character Creator Panel
+- Name
+- Race (Human, Elf, Dwarf, Tiefling)
+- Class (Fighter, Rogue, Cleric, Wizard)
+- Background
+
+Make inputs styled (not plain HTML inputs):
+- custom dropdowns
+- glowing focus states
+- smooth animations
+
+---
+
+2. Visual Builder (HIGH PRIORITY)
+
+Create a layered character preview system:
+
+- Base avatar silhouette
+- Overlay features:
+  - hair
+  - eyes
+  - markings
+  - accessories
+
+Even if using placeholders, structure it like a real system.
+
+Add:
+- animated glow effects for magic races
+- subtle idle animation (pulse, shimmer, etc.)
+
+---
+
+3. Lore-Based Aesthetic System
+
+Dynamically change visuals and UI accents:
+
+- Tiefling → red/purple glow, horns, infernal tones
+- Elf → cool tones, elegant highlights
+- Rogue → darker UI accents
+- Cleric → gold/light accents
+
+---
+
+4. Personality / Vibe Generator
+
+- Let user select traits
+- Generate a short fantasy-style character description
+
+Make output feel immersive:
+- styled like a “scroll” or “arcane text panel”
+
+---
+
+5. Character Card (SHOWCASE PIECE)
+
+This is the most important visual element.
+
+Design a beautiful card that includes:
+- Character name
+- Race / class
+- Styled portrait area
+- Description
+
+Make it:
+- highly polished
+- centered
+- shareable-looking
+
+Add:
+- glow borders
+- gradient edges
+- subtle animation
+
+---
+
+6. Microinteractions
+
+- Button hover glow
+- Smooth transitions when changing race/class
+- Fade/slide animations
+- Loading shimmer effects
+
+---
+
+7. Component Structure
+
+Break into reusable components:
+- CharacterForm
+- VisualBuilder
+- CharacterPreviewCard
+- TraitSelector
+- DescriptionPanel
+
+Keep code clean and organized.
+
+---
+
+CONSTRAINTS:
+
+- Do not use plain/basic styling
+- Do not build a simple form UI
+- Focus heavily on visual polish
+- Use placeholder assets if needed but structure for expansion
+- No backend required
+
+---
+
+GOAL:
+
+This should look like something between:
+- a fantasy RPG character creator
+- a polished indie game UI
+- a premium web app
+
+When someone sees it, the reaction should be:
+“Wait… you built this?”
+
+Prioritize aesthetics, smooth UX, and visual quality over feature complexity.
